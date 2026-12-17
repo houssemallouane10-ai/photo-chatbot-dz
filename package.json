@@ -1,0 +1,19 @@
+{
+  "name": "photo-chatbot-dz",
+  "version": "1.0.0",
+  "description": "Chatbot b'Darja l'page Facebook w Instagram ta3 photographe — yrod 3la les messages, les fovals, les commentaires",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "chat": "node --disable-warning=ExperimentalWarning scripts/chat.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "express": "^5.3.0"
+  }
+}
